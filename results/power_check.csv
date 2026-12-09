@@ -1,0 +1,5 @@
+design,source,sample_size,mean_tail,samples,unfittable,rejected,share_rejected
+n50,s38417,50,48.81818181818182,50,17,3,0.06
+n120,s38417,120,114.28,50,0,12,0.24
+n200,s38417,200,190.62,50,0,19,0.38
+n650,s38417,650,650.0,50,0,48,0.96

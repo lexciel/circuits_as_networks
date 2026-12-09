@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+# sources cloned by synth.sh
+src/
+logs/

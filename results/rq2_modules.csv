@@ -1,0 +1,31 @@
+design,graph,module,cells,F1
+serv,clique,alu,28,0.45783132530120485
+serv,clique,bufreg,49,0.8095238095238094
+serv,clique,bufreg2,110,0.46896551724137925
+serv,clique,ctrl,59,0.717391304347826
+serv,clique,decode,77,0.40718562874251496
+serv,clique,gen_csr,59,0.4713375796178344
+serv,clique,immdec,68,0.7571428571428572
+serv,clique,mem_if,18,0.1896551724137931
+serv,clique,rf_if,39,0.45255474452554756
+serv,clique,state,89,0.6096256684491977
+serv,weighted clique,alu,28,0.6913580246913581
+serv,weighted clique,bufreg,49,0.9462365591397849
+serv,weighted clique,bufreg2,110,0.625
+serv,weighted clique,ctrl,59,0.717391304347826
+serv,weighted clique,decode,77,0.4571428571428572
+serv,weighted clique,gen_csr,59,0.6857142857142857
+serv,weighted clique,immdec,68,0.7857142857142858
+serv,weighted clique,mem_if,18,0.711111111111111
+serv,weighted clique,rf_if,39,0.37500000000000006
+serv,weighted clique,state,89,0.6433566433566433
+serv,wire,alu,28,0.6746987951807228
+serv,wire,bufreg,49,0.9052631578947369
+serv,wire,bufreg2,110,0.625
+serv,wire,ctrl,59,0.717391304347826
+serv,wire,decode,77,0.4397163120567376
+serv,wire,gen_csr,59,0.6950354609929077
+serv,wire,immdec,68,0.45454545454545453
+serv,wire,mem_if,18,0.5777777777777777
+serv,wire,rf_if,39,0.36065573770491804
+serv,wire,state,89,0.5793103448275861

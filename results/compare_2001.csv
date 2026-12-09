@@ -1,0 +1,9 @@
+measure,paper_2001,ISCAS89,EPFL_and_SERV
+circuits,51,29,21
+C_above_random,25,13,5
+C_below_random,26,16,16
+C_zero,17,12,9
+mean_degree,3.65,3.4627957002059313,3.784806663081479
+L_over_random_median,,1.2125506566001918,1.0083431078822442
+L_over_random_max,,2.3262228317452376,13.753168437806607
+spearman_size_vs_C_ratio,,0.786764705882353,0.1188811188811189
